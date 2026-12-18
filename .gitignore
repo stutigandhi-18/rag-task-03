@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+*.jsonl
+*.pdf
+generated/
+NCERT_RAG_DATA/

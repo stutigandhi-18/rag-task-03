@@ -1,0 +1,1 @@
+# Scripts use only the standard library. Extraction needs pymupdf==1.28.2 (see RAGUnderPressure starter/requirements.txt).
